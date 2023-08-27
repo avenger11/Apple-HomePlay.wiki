@@ -1,0 +1,1 @@
+* [home-assistant-variables](https://github.com/snarky-snark/home-assistant-variables)
