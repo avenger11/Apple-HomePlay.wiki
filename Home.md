@@ -1,1 +1,1 @@
-Welcome to the Apple-HomePlay wiki!
+Welcome to the HomeOS Wiki
