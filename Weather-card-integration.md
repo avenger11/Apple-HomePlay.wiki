@@ -4,10 +4,15 @@
 ### 1. HACS interface installation required
 * card-mod: https://github.com/thomasloven/lovelace-card-mod
 
-### 2. Folder and files needed
-* weather folder in HomeOS_Module folder
-* weather_package.yaml file in packages folder
-* weather_media folder in www folder
+### 2. Configuration.yaml file code addition if not already done
+
+    homeassistant:
+      packages: !include_dir_named packages
+
+### 3. Folder and files needed
+- weather folder in HomeOS_Module folder
+- weather_package.yaml file in packages folder
+- weather_media folder in www folder
 
 ### 3. How to integrate
 * Add !include HomeOS_Module/weather/weather_card.yaml in the section of a layout in HomeOS.yaml file
