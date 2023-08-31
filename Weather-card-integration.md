@@ -1,3 +1,6 @@
+
+![image](https://github.com/avenger11/Apple-HomePlay/assets/37946892/532ac08e-987d-445c-b44d-ff764b47d4fa)
+
 ### HACS interface installation required
 * card-mod: https://github.com/thomasloven/lovelace-card-mod
 
