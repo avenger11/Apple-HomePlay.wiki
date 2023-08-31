@@ -9,6 +9,9 @@
     homeassistant:
       packages: !include_dir_named packages
 
+    frontend:
+      themes: !include_dir_merge_named themes
+
 ### 3. Folder and files needed
 - weather folder in HomeOS_Module folder
 - weather_package.yaml file in packages folder
