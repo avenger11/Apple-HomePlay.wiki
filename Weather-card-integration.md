@@ -1,8 +1,14 @@
-HACS interface installation required:
+### HACS interface installation required
 * card-mod: https://github.com/thomasloven/lovelace-card-mod
 
+### Folder and files needed
+* weather folder in HomeOS_Module folder
+* weather_package.yaml file in packages folder
+* weather_media folder in www folder
 
-List of .yaml and media needed:
+### How to integrate
+* Add !include HomeOS_Module/weather/weather_card.yaml in the section of a layout in HomeOS.yaml file
+* Open weather_package.yaml file and follow Integration instruction header comment in the file.
 
 In theme:
 Day / night weather icon 
