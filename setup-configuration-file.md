@@ -1,4 +1,4 @@
-This additional code will be needed to ensure this dashboard work.
+> This additional code will be needed to ensure this dashboard work.
 
 Add the following to your configuration.yaml file to reference the main file HomeOS.yaml
 
