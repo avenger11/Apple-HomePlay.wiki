@@ -10,7 +10,9 @@
       packages: !include_dir_named packages
 
     frontend:
-      themes: !include_dir_merge_named themes
+      themes: 
+        light: !include_dir_merge_named themes/HomeOS/light/
+        dark: !include_dir_merge_named themes/HomeOS/dark/
 
 ### 3. Folder and files needed
 - weather folder in HomeOS_Module folder
