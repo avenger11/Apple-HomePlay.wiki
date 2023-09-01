@@ -18,6 +18,8 @@
 - weather folder in HomeOS_Module folder
 - weather_package.yaml file in packages folder
 - weather_media folder in www folder
+- weather_theme_dark.yaml file in themes/HomeOS/dark folder
+- weather_theme_light.yaml file in themes/HomeOS/light folder
 
 ### 3. How to integrate
 * Add !include HomeOS_Module/weather/weather_card.yaml in the section of a layout in HomeOS.yaml file
