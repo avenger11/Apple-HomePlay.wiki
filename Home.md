@@ -1,1 +1,3 @@
-## # Welcome to HomeOS Wiki
+## Welcome to HomeOS Wiki
+
+Start by 
