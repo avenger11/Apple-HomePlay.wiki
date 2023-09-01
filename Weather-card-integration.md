@@ -24,9 +24,3 @@
 ### 3. How to integrate
 * Add !include HomeOS_Module/weather/weather_card.yaml in the section of a layout in HomeOS.yaml file
 * Open weather_package.yaml file and follow Integration instruction header comment in the file.
-
-In theme:
-Day / night weather icon 
-
-in www folder:
-add weather_media folder
