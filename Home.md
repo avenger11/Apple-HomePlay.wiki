@@ -1,3 +1,5 @@
 ## Welcome to HomeOS Wiki
 
+
+If you wish to integrate only one card within your own dashboard, follow this steps.
 Start by [Files-and-Folder-Structure-Conventions](https://github.com/avenger11/Apple-HomePlay/wiki/Files-and-Folder-Structure-Conventions) to understand the layout of all the file needed for one card.
