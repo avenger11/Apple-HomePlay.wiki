@@ -1,4 +1,4 @@
-## Welcome to HomeOS Wiki
+# Welcome to HomeOS Wiki
 
 
 If you wish to integrate only one card within your own dashboard, follow these steps.
