@@ -1,6 +1,6 @@
 > This additional code will be needed in your configuration.yaml file to ensure this dashboard work.
 
-Add the following for including the theme
+Add the following for including HomeOS theme
 
     frontend:
       themes: 
