@@ -1,7 +1,7 @@
 
 ### A Typical files and folder directory layout for each card
 
-> this will be an example based on the weather card integration
+> this will be an example for the weather card integration
 
     .
     ├── ...
@@ -13,7 +13,10 @@
     │   ├── weather_package.yaml           # Entity to change to integrate the card
     ├── themes
     │   ├── HomeOS
-    │       ├── HomeOS_theme.yaml          # 
+    │       ├── light
+    │           ├── weather_theme_light.yaml
+    │       ├── dark
+    │           ├── weather_theme_dark.yaml
     ├── www 
     │   ├── weather_media                  # Add the complete folder, it contains image, svg used by the card
     │       ├── clearsky_night.png
