@@ -1,6 +1,13 @@
-> This additional code will be needed to ensure this dashboard work.
+> This additional code will be needed in your configuration.yaml file to ensure this dashboard work.
 
-Add the following to your configuration.yaml file to reference the main file HomeOS.yaml
+Add the following for including the theme
+
+    frontend:
+      themes: 
+        light: !include_dir_merge_named themes/HomeOS/light/
+        dark: !include_dir_merge_named themes/HomeOS/dark/
+
+Add the following to reference the main file HomeOS.yaml
 
     lovelace:
       dashboards:
@@ -11,9 +18,4 @@ Add the following to your configuration.yaml file to reference the main file Hom
           icon: mdi:home
           show_in_sidebar: true
 
-Add the following for including the theme
 
-    frontend:
-      themes: 
-        light: !include_dir_merge_named themes/HomeOS/light/
-        dark: !include_dir_merge_named themes/HomeOS/dark/
