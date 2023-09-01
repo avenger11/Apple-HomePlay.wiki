@@ -7,4 +7,4 @@ Start by [Files-and-Folder-Structure-Conventions](https://github.com/avenger11/A
 
 then [Setup-configuration.yaml-file](https://github.com/avenger11/Apple-HomePlay/wiki/Setup-configuration.yaml-file)
 
-and 
+and [Weather-card-integration](https://github.com/avenger11/Apple-HomePlay/wiki/Weather-card-integration)
