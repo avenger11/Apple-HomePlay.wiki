@@ -23,3 +23,10 @@
     │       ├── Icons=cloud.bolt.fill.png
     │       ├── ...
     
+
+In conclusion, each card will need the following file and folder in order to work properly:
+* One folder in HomeOS_Module (i.e: weather folder) this is the definition of the card
+* One folder in www for all the picture, icon used by the card (i.e weather_media)
+* One file in package for the edition of the entity and value template (i.e weather_package.yaml)
+* One file in themes/HomeOS/light for the light theme version of the card
+* One file in themes/HomeOS/dark for the dark theme version of the card
