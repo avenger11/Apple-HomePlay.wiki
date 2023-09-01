@@ -1,7 +1,7 @@
 ## Welcome to HomeOS Wiki
 
 
-If you wish to integrate only one card within your own dashboard, follow this steps.
+If you wish to integrate only one card within your own dashboard, follow these steps.
 
 > This is the example for integrating the weather card into your dashboard
 
