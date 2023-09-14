@@ -1,22 +1,28 @@
-### Hardware
+# Hardware
 
 * ZB-GW03 Tasmota- MQTT pre-install
 
-### Setup
+# Setup
 
-channel 25
+### channel 25
 
+    zbconfig {"channel":25}
 
-**Switch Off Wifi**
+[Tasmota command zigbee](https://tasmota.github.io/docs/Commands/#zigbee)
 
-In my use case no need for wifi
+### Switch Off Wifi
 
-0 = disable Wi-Fi
-1 = enable Wi-Fi (default)
+> In my use case no need for wifi
+
+`0 = disable Wi-Fi`
+`1 = enable Wi-Fi (default)`
+
 ESP8266 only:
-2 = Wi-Fi mode 802.11b
-3 = Wi-Fi mode 802.11b/g
-4 = Wi-Fi mode 802.11b/g/n
+
+`2 = Wi-Fi mode 802.11b`
+`3 = Wi-Fi mode 802.11b/g`
+`4 = Wi-Fi mode 802.11b/g/n`
+
 When wifi is Off it is always returned On after a restart except for a wake-up from deepsleep.
 
     wifi 0
