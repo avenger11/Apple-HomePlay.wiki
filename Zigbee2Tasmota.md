@@ -51,3 +51,5 @@ When wifi is Off it is always returned On after a restart except for a wake-up f
 # Useful links
 
 [how-to-use-zigbee2tasmota-with-home-assistant](https://thehelpfulidiot.com/how-to-use-zigbee2tasmota-with-home-assistant)
+
+[adding-an-mqtt-device-to-home-assistant](https://stevessmarthomeguide.com/adding-an-mqtt-device-to-home-assistant/)
