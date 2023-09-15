@@ -30,6 +30,14 @@ When wifi is Off it is always returned On after a restart except for a wake-up f
 [Tasmota command wifi](https://tasmota.github.io/docs/Commands/#wi-fi)
 
 
+### SetOption to activate
+
+| Command | Parameters |
+| ------- | ---------- |
+| `SetOptions83` | Uses Zigbee device friendly name instead of 16 bits short addresses as JSON key when <br> reporting values and commands <br> `0` = JSON key as short address <br> `1` = JSON key as friendly name |
+
+
+
 # Setup Zigbee Device
 
 Renaming a device make it easier to identify it when looking at the mqtt data raw.
