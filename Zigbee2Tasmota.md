@@ -56,22 +56,36 @@ Also see [SetOption83 1](https://tasmota.github.io/docs/Commands/#setoption83) t
 
 # Setup Home Assistant YAML
 
+> configuration listed per item, this method is considered as best pratice
 
     mqtt:
-     sensor:
-     - unique_id: basement_remote_switch
-       name: "Remote Switch Basement"
-       state_topic: "tele/ZbBridge/basement_remote_switch/SENSOR"
-       expire_after: 1 # Remove the state after 1 second
-       value_template: >
-         {% if value_json['ZbReceived']['0x2554']['Power'] == 2 %}
-           single
-         {% elif value_json['ZbReceived']['0x2554']['Power'] == 1 %}
-           double
-         {% else %}
-           long
-         {% endif %}
-       qos: 0
+     - {domain}:
+       name: ""
+       ...
+     - {domain}:
+       name: ""
+       ...
+
+
+> The following is an example for a SONOFF remote switch
+
+    mqtt:
+     - sensor:
+         unique_id: basement_remote_switch
+         name: "Remote Switch Basement"
+         state_topic: "tele/ZbBridge/basement_remote_switch/SENSOR"
+         expire_after: 1 # Remove the state after 1 second
+         value_template: >
+           {% if value_json['ZbReceived']['0x2554']['Power'] == 2 %}
+             single
+           {% elif value_json['ZbReceived']['0x2554']['Power'] == 1 %}
+             double
+           {% else %}
+             long
+           {% endif %}
+         qos: 0
+
+
 
 # Useful links
 
