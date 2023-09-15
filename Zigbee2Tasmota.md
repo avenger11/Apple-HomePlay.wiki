@@ -32,8 +32,19 @@ When wifi is Off it is always returned On after a restart except for a wake-up f
 
 # Setup Zigbee Device
 
-Rename
+Renaming a device make it easier to identify it when looking at the mqtt data raw.
 
+    zbname <device>,<name>
+
+Sets or reads the Zigbee device friendly name (up to 32 characters).
+
+`<device>,<name>` sets the new friendly name
+
+`<device>, (empty name)` clears the friendly name
+
+`<device>` displays the current friendly name
+
+Also see [SetOption83 1](https://tasmota.github.io/docs/Commands/#setoption83) to enable friendly names as JSON keys instead of ShortAddr.
 
 # Setup Home Assistant YAML
 
