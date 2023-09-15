@@ -4,7 +4,7 @@
 
 # Setup Zigbee Coordinator
 
-### channel 25
+### Channel 25
 
     zbconfig {"channel":25}
 
@@ -28,6 +28,12 @@ When wifi is Off it is always returned On after a restart except for a wake-up f
     wifi 0
 
 [Tasmota command wifi](https://tasmota.github.io/docs/Commands/#wi-fi)
+
+
+# Setup Zigbee Device
+
+Rename
+
 
 # Setup Home Assistant YAML
 
