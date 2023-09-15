@@ -35,7 +35,7 @@ When wifi is Off it is always returned On after a restart except for a wake-up f
 | Command | Parameters |
 | ------- | ---------- |
 | `SetOptions83` | Uses Zigbee device friendly name instead of 16 bits short addresses as JSON key when <br> reporting values and commands <br> `0` = JSON key as short address <br> `1` = JSON key as friendly name |
-
+| `SetOption112` | `0` = (default) <br> `1` = use friendly name in Zigbee topic |
 
 
 # Setup Zigbee Device
