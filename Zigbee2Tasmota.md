@@ -30,12 +30,15 @@ When wifi is Off it is always returned On after a restart except for a wake-up f
 [Tasmota command wifi](https://tasmota.github.io/docs/Commands/#wi-fi)
 
 
-### SetOption to activate
+### Option to activate
 
-| Command | Parameters |
-| ------- | ---------- |
-| `SetOptions83` | Uses Zigbee device friendly name instead of 16 bits short addresses as JSON key when <br> reporting values and commands <br> `0` = JSON key as short address <br> `1` = JSON key as friendly name |
-| `SetOption112` | `0` = (default) <br> `1` = use friendly name in Zigbee topic |
+This is the list of option to activate to ensure everything work.
+
+| Command | Parameters | Comment |
+| ------- | ---------- | ----------- |
+| `SetOptions83 1` | Uses Zigbee device friendly name instead of 16 bits short addresses as JSON key when <br> reporting values and commands <br> `0` = JSON key as short address <br> `1` = JSON key as friendly name | |
+| `SetOption112 1` | `0` = (default) <br> `1` = use friendly name in Zigbee topic | |
+| `SensorRetain 1` | `0` = disable use of sensor MQTT retain flag (default) <br> `1` = enable MQTT retain flag on message tele/%topic%/SENSOR | If this is not set when HA restart the sensor state will be unavailable until the sensor send an update |
 
 
 # Setup Zigbee Device
