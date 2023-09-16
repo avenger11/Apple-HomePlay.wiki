@@ -67,24 +67,48 @@ Also see [SetOption83 1](https://tasmota.github.io/docs/Commands/#setoption83) t
        ...
 
 
-> The following is an example for a SONOFF remote switch
+> The following is an example for the aqara water leak sensor
 
     mqtt:
-     - sensor:
-         unique_id: basement_remote_switch
-         name: "Remote Switch Basement"
-         state_topic: "tele/ZbBridge/basement_remote_switch/SENSOR"
-         expire_after: 1 # Remove the state after 1 second
-         value_template: >
-           {% if value_json['ZbReceived']['0x2554']['Power'] == 2 %}
-             single
-           {% elif value_json['ZbReceived']['0x2554']['Power'] == 1 %}
-             double
-           {% else %}
-             long
-           {% endif %}
-         qos: 0
+    # +----------------------------------------------------------------------------+
+    # | Definition of the water sensor for the washing machine                     |
+    # +----------------------------------------------------------------------------+
+      - binary_sensor:
+        unique_id: WaterSensor.WashingMachine_state
+        name: "Water Sensor"
+        state_topic: "tele/ZbBridge/WaterSensor.WashingMachine/SENSOR"
+        value_template: "{{ value_json['ZbReceived']['WaterSensor.WashingMachine']['Water'] }}"
+        payload_on: 1
+        payload_off: 0
+        qos: 0
+        availability_topic: "tele/ZbBridge/LWT"
+        payload_available: "Online"
+        payload_not_available: "Offline"
+        device_class: "moisture"
+        device:
+          identifiers: "0xF268"
+          manufacturer: "Aqara"
+          model: "lumi.sensor_wleak"
+          via_device: "Zigbee Bridge Tasmota"
+          name: "WaterSensor.BasementWashingMachine"
+        icon: mdi:water
 
+      - sensor:
+        unique_id: WaterSensor.WashingMachine_battery
+        name: "Battery"
+        state_topic: "tele/ZbBridge/WaterSensor.WashingMachine/SENSOR"
+        value_template: "{{ value_json['ZbReceived']['WaterSensor.WashingMachine']['BatteryPercentage'] }}"
+        unit_of_measurement: "%"
+        qos: 0
+        device_class: battery
+        device:
+          identifiers: "0xF268"
+          manufacturer: "Aqara"
+          model: "lumi.sensor_wleak"
+          via_device: "Zigbee Bridge Tasmota"
+          name: "WaterSensor.BasementWashingMachine"
+        icon: mdi:battery
+        entity_category: 'diagnostic'
 
 
 # Useful links
