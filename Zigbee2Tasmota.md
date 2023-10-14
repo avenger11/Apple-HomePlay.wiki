@@ -114,7 +114,22 @@ Also see [SetOption83 1](https://tasmota.github.io/docs/Commands/#setoption83) t
         entity_category: 'diagnostic'
 
 
+# Use with Zigbee2MQTT
+
+go into Configuration other and change the template by 
+
+`{"NAME":"ZHA-bridge","GPIO":[0,0,5472,0,5504,0,0,0,5793,5792,320,544,5536,0,5600,0,0,0,0,5568,0,0,0,0,0,0,0,0,608,640,32,0,0,0,0,0],"FLAG":0,"BASE":1}`
+
+Then start the TCP server with the command:
+
+`Rule1 ON System#Boot do TCPStart 8888 endon`
+
+Restart
+
+
 # Useful links
+
+[Use Zigbee2MQTT](https://zigbee.blakadder.com/Sonoff_ZBBridge.html)
 
 [how-to-use-zigbee2tasmota-with-home-assistant](https://thehelpfulidiot.com/how-to-use-zigbee2tasmota-with-home-assistant)
 
