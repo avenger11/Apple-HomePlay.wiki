@@ -32,3 +32,4 @@ This additional code will be needed in your configuration.yaml file to ensure th
 ### Custom integration 
 * [custom-brand-icons](https://github.com/elax46/custom-brand-icons)
 * [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode)
+* [Button Card](https://github.com/custom-cards/button-card)
