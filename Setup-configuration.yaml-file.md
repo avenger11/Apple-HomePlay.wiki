@@ -29,4 +29,6 @@ This additional code will be needed in your configuration.yaml file to ensure th
           icon: mdi:home
           show_in_sidebar: true
 
+### Custom integration 
+* [custom-brand-icons](https://github.com/elax46/custom-brand-icons)
 
