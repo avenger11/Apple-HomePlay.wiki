@@ -27,3 +27,8 @@
 # HACS Installation
 
 [Video HACS Installation](https://www.youtube.com/watch?v=HhfwaZgIJDU&ab_channel=SimplySmartHouse)
+
+
+# HealthCheck for container Health
+
+https://github.com/bkupidura/hass-simple-healthcheck
