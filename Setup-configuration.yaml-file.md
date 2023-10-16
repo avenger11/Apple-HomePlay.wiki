@@ -22,12 +22,12 @@ This additional code will be needed in your configuration.yaml file to ensure th
 
     lovelace:
       dashboards:
-        home-os:
-          mode: yaml
-          filename: HomeOS.yaml
-          title: HomeOS
-          icon: mdi:home
-          show_in_sidebar: true
+          lovelace-homeos:
+            mode: yaml
+            filename: homeos.yaml
+            title: HomeOS
+            icon: phu:homekit
+            show_in_sidebar: true
 
 ### Custom integration 
 * [custom-brand-icons](https://github.com/elax46/custom-brand-icons)
