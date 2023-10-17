@@ -29,7 +29,7 @@ This additional code will be needed in your configuration.yaml file to ensure th
             icon: phu:homekit
             show_in_sidebar: true
 
-### Custom integration 
+### Custom integration required to install via HACS
 * [custom-brand-icons](https://github.com/elax46/custom-brand-icons)
 * [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode)
 * [Button Card](https://github.com/custom-cards/button-card)
