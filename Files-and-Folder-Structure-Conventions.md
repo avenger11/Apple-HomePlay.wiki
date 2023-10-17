@@ -5,14 +5,14 @@
 
     .
     ├── ...
-    ├── HomeOS.yaml                    # This is where the card is called !include HomeOS_Module/weather/weather_card.yaml 
-    ├── HomeOS_Module
+    ├── homeos.yaml                    # This is where the card is called !include HomeOS_Module/weather/weather_card.yaml 
+    ├── homeos_Module
     │   ├── weather
     │       ├── weather_card.yaml          # Full definition of the card
     ├── packages
     │   ├── weather_package.yaml           # Entity to change to integrate the card
     ├── themes
-    │   ├── HomeOS
+    │   ├── homeos
     │       ├── light
     │           ├── weather_theme_light.yaml
     │       ├── dark
