@@ -34,3 +34,4 @@ This additional code will be needed in your configuration.yaml file to ensure th
 * [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode)
 * [Button Card](https://github.com/custom-cards/button-card)
 * [Layout Card](https://github.com/thomasloven/lovelace-layout-card)
+* [Card Mod](https://github.com/thomasloven/lovelace-card-mod)
