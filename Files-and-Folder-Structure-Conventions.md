@@ -30,3 +30,22 @@ In conclusion, each card will need the following file and folder in order to wor
 * One file in package for the edition of the entity and value template (i.e weather_package.yaml)
 * One file in themes/HomeOS/light for the light theme version of the card
 * One file in themes/HomeOS/dark for the dark theme version of the card
+
+
+
+# Naming convention
+
+By default, everything will be in lower case.
+
+### File convention
+
+`name_type_sub-type.extension`
+
+example: weather_card.yaml
+
+
+### theme variable convention
+
+`homeos-type-definition:`
+
+example: homeos-topbar-height:
