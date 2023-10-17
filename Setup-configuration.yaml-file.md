@@ -2,12 +2,10 @@ This additional code will be needed in your configuration.yaml file to ensure th
 
 # HomeOS Theme
 
-> Add the following for including HomeOS theme
+> Add the following for including HomeOS theme, general_theme.yaml !include the light and dark theme folder 
 
     frontend:
-      themes: 
-        light: !include_dir_merge_named themes/HomeOS/light/
-        dark: !include_dir_merge_named themes/HomeOS/dark/
+      themes: !include themes/homeos/general_theme.yaml
 
 # HomeOS Package
 
