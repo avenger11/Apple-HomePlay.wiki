@@ -1,6 +1,6 @@
 This additional code will be needed in your configuration.yaml file to ensure this dashboard work.
 
-### HomeOS Theme
+# HomeOS Theme
 
 > Add the following for including HomeOS theme
 
@@ -9,14 +9,14 @@ This additional code will be needed in your configuration.yaml file to ensure th
         light: !include_dir_merge_named themes/HomeOS/light/
         dark: !include_dir_merge_named themes/HomeOS/dark/
 
-### HomeOS Package
+# HomeOS Package
 
 > Add the following for including all the package needed
 
     homeassistant:
       packages: !include_dir_named packages
 
-### HomeOS Dashboard
+# HomeOS Dashboard
 
 > Add the following to reference the main file HomeOS.yaml
 
@@ -29,7 +29,7 @@ This additional code will be needed in your configuration.yaml file to ensure th
             icon: phu:homekit
             show_in_sidebar: true
 
-### Custom integration required to install via HACS
+# Custom integration required to install via HACS
 * [custom-brand-icons](https://github.com/elax46/custom-brand-icons)
 * [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode)
 * [Button Card](https://github.com/custom-cards/button-card)
