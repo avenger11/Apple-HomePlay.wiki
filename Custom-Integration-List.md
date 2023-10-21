@@ -1,1 +1,5 @@
-under construction
+* [custom-brand-icons](https://github.com/elax46/custom-brand-icons)
+* [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode)
+* [Button Card](https://github.com/custom-cards/button-card)
+* [Layout Card](https://github.com/thomasloven/lovelace-layout-card)
+* [Card Mod](https://github.com/thomasloven/lovelace-card-mod)
