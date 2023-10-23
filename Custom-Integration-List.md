@@ -15,9 +15,12 @@ font.css location: /www/
 
 Add in configuration.yaml
 
-    frontend:
-      extra_module_url:
-        - /local/font.css
+    lovelace:
+      mode: yaml
+      resources:
+        [
+           { url: '/local/fonts.css?v=2.1',type: css}
+        ]
 
 Add in general_theme.yaml
 
