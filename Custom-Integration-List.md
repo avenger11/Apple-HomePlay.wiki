@@ -6,7 +6,7 @@
 * [Layout Card](https://github.com/thomasloven/lovelace-layout-card)
 * [Card Mod](https://github.com/thomasloven/lovelace-card-mod)
 * [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive)
-
+* [Swipe-Card](https://github.com/bramkragten/swipe-card)
 
 # Apple Font Installation 
 
